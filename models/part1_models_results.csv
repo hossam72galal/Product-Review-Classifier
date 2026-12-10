@@ -1,0 +1,5 @@
+Model,Accuracy,Weighted F1,Macro F1,Train Time (s)
+Logistic Regression,0.8073,0.8289,0.6404,10.19
+Linear SVM (LinearSVC),0.7997,0.8194,0.6215,5.98
+Multinomial Naive Bayes,0.7639,0.7974,0.611,0.12
+Logistic Regression (Tuned C=5.0),0.8058,0.8251,0.631,0.0
